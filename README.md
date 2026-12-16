@@ -41,7 +41,7 @@
 - **harryphotoshoot.jpg:** Found on Pinterest, https://es.pinterest.com/pin/727894358537936008/ (original photographer and license unknown)
 - **Note on images:** Harry Styles's music, name and likeness are not openly licensed, so I credited the pages where I found these photos and included links to them.
 - **intro.m4a:** Recorded by me
-- **Code help:** HTML, CSS and JavaScript with support from  Claude (Anthropic) and edited by me.
+- **Code help:** HTML, CSS and JavaScript with guided with Claude (Anthropic) and edited by me.
 
 ## Reflection
 

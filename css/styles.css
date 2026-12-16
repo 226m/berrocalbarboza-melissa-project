@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background: linear-gradient(135deg, #FDE2E8, #FFF6CC);
+  color: #333333;
+}
+
+header {
+  text-align: center;
+  padding: 24px 16px 8px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 2.2rem;
+  color: #444444;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+nav a {
+  padding: 10px 18px;
+  border-radius: 12px;
+  background: #F9C6D3;
+  color: #333333;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.15s, background 0.15s;
+}
+
+nav a:hover,
+nav a:focus {
+  background: #FFF0A8;
+  transform: scale(1.05);
+}
+
+/* ===== Card ===== */
+main {
+  max-width: 760px;
+  width: 90%;
+  margin: 24px auto;
+  padding: 28px;
+  background: #FFFDF8;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+section {
+  margin-bottom: 28px;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  color: #444444;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+main a {
+  color: #333333;
+  font-weight: bold;
+}
+
+main a:hover {
+  background: #FFF0A8;
+}
+
+/* ===== Images ===== */
+img {
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+figure {
+  margin: 0 0 16px;
+}
+
+figcaption {
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+/* ===== Quiz questions ===== */
+.question {
+  margin-bottom: 18px;
+  padding: 14px;
+  background: #FFF8DC;
+  border-radius: 12px;
+}
+
+.question label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+select,
+input {
+  width: 100%;
+  max-width: 300px;
+  padding: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 2px solid #F9C6D3;
+  border-radius: 10px;
+  background: white;
+}
+
+select:focus,
+input:focus {
+  outline: 3px solid #FFF0A8;
+}
+
+/* ===== Buttons ===== */
+#calculate-btn {
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  background: #F9C6D3;
+  color: #333333;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.15s;
+}
+
+#calculate-btn:hover {
+  background: #FFF0A8;
+  transform: scale(1.05);
+}
+
+/* ===== Results (added by JavaScript) ===== */
+#error-message {
+  color: #B00020;
+  font-weight: bold;
+  min-height: 1.5em;
+}
+
+.invalid {
+  border-color: #B00020;
+  background: #FDECEA;
+}
+
+#results ul {
+  margin: 0 0 12px;
+}
+
+.fan-message {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 8px 16px 24px;
+  font-size: 0.9rem;
+}

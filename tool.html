@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guess the Harry Styles Song</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>Guess the Harry Styles Song</h1>
+    <nav>
+      <a href="index.html">About Harry</a>
+      <a href="tool.html">Guess the Song</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>How to Play</h2>
+      <ul>
+        <li>Read each clue and pick the song from the list.</li>
+        <li>Each correct song is worth <strong>30 points</strong>.</li>
+        <li>Answer the bonus question for up to 10 more points.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>The Clues</h2>
+
+      <div class="question">
+        <label for="song1">Clue 1: 🍉🍬☀️</label>
+        <select id="song1">
+          <option value="">Choose a song...</option>
+          <option value="Watermelon Sugar">Watermelon Sugar</option>
+          <option value="Golden">Golden</option>
+          <option value="American Girls">American Girls</option>
+          <option value="As It Was">As It Was</option>
+          <option value="Adore You">Adore You</option>
+          <option value="Sign of the Times">Sign of the Times</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label for="song2">Clue 2: ✨🌅🏃 The first song on Fine Line. In the video he runs along the coast of Italy.</label>
+        <select id="song2">
+          <option value="">Choose a song...</option>
+          <option value="Watermelon Sugar">Watermelon Sugar</option>
+          <option value="Golden">Golden</option>
+          <option value="American Girls">American Girls</option>
+          <option value="As It Was">As It Was</option>
+          <option value="Adore You">Adore You</option>
+          <option value="Sign of the Times">Sign of the Times</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label for="song3">Clue 3: 🇺🇸👯💍 From his 2026 album, about watching his friends get married.</label>
+        <select id="song3">
+          <option value="">Choose a song...</option>
+          <option value="Watermelon Sugar">Watermelon Sugar</option>
+          <option value="Golden">Golden</option>
+          <option value="American Girls">American Girls</option>
+          <option value="As It Was">As It Was</option>
+          <option value="Adore You">Adore You</option>
+          <option value="Sign of the Times">Sign of the Times</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label for="bonus-year">Bonus: What year did Watermelon Sugar come out?</label>
+        <input type="number" id="bonus-year" min="2000" max="2026">
+      </div>
+
+      <button type="button" id="calculate-btn">Calculate</button>
+    </section>
+
+    <section>
+      <h2>Your Results</h2>
+      <p id="error-message"></p>
+      <div id="results"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Treat people with kindness 💗</p>
+  </footer>
+</body>
+</html>
